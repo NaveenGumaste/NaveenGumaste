@@ -35,8 +35,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NaveenGumaste/keyskills"><img src="./assets/work-keyskills.svg" width="49.5%" alt="KeySkills — Portable skill suite for AI coding agents" /></a>&nbsp;<a href="https://naveengumaste.me/projects/kairodash"><img src="./assets/work-kairodash.svg" width="49.5%" alt="KairoDash — AWS OIDC, Terraform and ARM64 container delivery" /></a>
+  <a href="https://github.com/NaveenGumaste/keyskills"><img src="./assets/work-keyskills.svg" width="48.5%" alt="KeySkills — Portable skill suite for AI coding agents" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://naveengumaste.me/projects/kairodash"><img src="./assets/work-kairodash.svg" width="48.5%" alt="KairoDash — AWS OIDC, Terraform and ARM64 container delivery" /></a>
 </p>
+
+#### Systems & Web Lab
 
 <p align="center">
   <a href="https://github.com/NaveenGumaste/elevate-labs-projects"><img src="./assets/work-elevate.svg" width="100%" alt="Elevate Labs — Kubernetes GitOps with Argo CD and Istio canary" /></a><br />
@@ -44,23 +46,29 @@
   <a href="https://github.com/NaveenGumaste/ai-cicd-failure-analyzer"><img src="./assets/work-analyzer.svg" width="100%" alt="AI CI/CD Analyzer — Workflow failure telemetry and diagnostics" /></a>
 </p>
 
+<br />
+
 <p align="center">
-  <a href="https://kairocal.naveengumaste.me/"><img src="./assets/bento-kairocal.svg" width="53.5%" alt="KairoCal — Indian brokerage, STT & break-even calculator" /></a>&nbsp;<a href="https://one-unitools.vercel.app/"><img src="./assets/bento-unitools.svg" width="45.5%" alt="UniTools — 40+ offline client-side developer utilities" /></a>
+  <a href="https://kairocal.naveengumaste.me/"><img src="./assets/bento-kairocal.svg" width="51.5%" alt="KairoCal — Indian brokerage, STT & break-even calculator" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://one-unitools.vercel.app/"><img src="./assets/bento-unitools.svg" width="45.5%" alt="UniTools — 40+ offline client-side developer utilities" /></a>
 </p>
 
 <p align="center">
-  <a href="https://caravan.naveengumaste.me/"><img src="./assets/bento-caravan.svg" width="32.8%" alt="Caravan — Retro cassette deck and Web Audio player" /></a>&nbsp;<a href="https://freshbase.ngxlabs.tech/"><img src="./assets/bento-freshbase.svg" width="32.8%" alt="Freshbase — First-day workstation app planner" /></a>&nbsp;<a href="https://github.com/NaveenGumaste/GitViz"><img src="./assets/bento-gitviz.svg" width="32.8%" alt="GitViz — Git commit and branch visualizer" /></a>
+  <a href="https://caravan.naveengumaste.me/"><img src="./assets/bento-caravan.svg" width="32.1%" alt="Caravan — Retro cassette deck and Web Audio player" /></a>&nbsp;&nbsp;&nbsp;<a href="https://freshbase.ngxlabs.tech/"><img src="./assets/bento-freshbase.svg" width="32.1%" alt="Freshbase — First-day workstation app planner" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/NaveenGumaste/GitViz"><img src="./assets/bento-gitviz.svg" width="32.1%" alt="GitViz — Git commit and branch visualizer" /></a>
 </p>
+
+<br />
 
 ### Stack & Credentials
 
 <p align="center">
-  <img src="./assets/bento-stack.svg" width="64%" alt="Cloud, DevOps, Web and AI engineering stack" />&nbsp;<img src="./assets/bento-edu.svg" width="35%" alt="Timeline: Congle Innovations, KLE Tech and JSS KHK" />
+  <img src="./assets/bento-stack.svg" width="62%" alt="Cloud, DevOps, Web and AI engineering stack" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="./assets/bento-edu.svg" width="34.8%" alt="Timeline: Congle Innovations, KLE Tech and JSS KHK" />
 </p>
 
 <p align="center">
-  <a href="https://ude.my/UC-5c57a99f-378d-49ed-b3f4-59a97a252c50"><img src="./assets/cert-devops.svg" width="19.5%" alt="Udemy DevOps certification" /></a>&nbsp;<a href="https://www.linkedin.com/in/naveenkumar-gumaste/details/certifications/"><img src="./assets/cert-agents.svg" width="19.5%" alt="Kaggle and Google AI Agents Intensive" /></a>&nbsp;<a href="https://ude.my/UC-9731ebc8-9378-4ecc-af9e-05eb30ea4a0f"><img src="./assets/cert-js.svg" width="19.5%" alt="JavaScript Zero to Expert certification" /></a>&nbsp;<a href="https://www.linkedin.com/in/naveenkumar-gumaste/details/certifications/"><img src="./assets/cert-junos.svg" width="19.5%" alt="Juniper JNCIA-Junos certification" /></a>&nbsp;<a href="https://www.linkedin.com/in/naveenkumar-gumaste/details/certifications/"><img src="./assets/cert-cloud.svg" width="19.5%" alt="AWS Educate Cloud 101 certification" /></a>
+  <a href="https://ude.my/UC-5c57a99f-378d-49ed-b3f4-59a97a252c50"><img src="./assets/cert-devops.svg" width="18.6%" alt="Udemy DevOps certification" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/naveenkumar-gumaste/details/certifications/"><img src="./assets/cert-agents.svg" width="18.6%" alt="Kaggle and Google AI Agents Intensive" /></a>&nbsp;&nbsp;&nbsp;<a href="https://ude.my/UC-9731ebc8-9378-4ecc-af9e-05eb30ea4a0f"><img src="./assets/cert-js.svg" width="18.6%" alt="JavaScript Zero to Expert certification" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/naveenkumar-gumaste/details/certifications/"><img src="./assets/cert-junos.svg" width="18.6%" alt="Juniper JNCIA-Junos certification" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/naveenkumar-gumaste/details/certifications/"><img src="./assets/cert-cloud.svg" width="18.6%" alt="AWS Educate Cloud 101 certification" /></a>
 </p>
+
+<br />
 
 ### Field Notes
 
@@ -71,8 +79,10 @@
   <a href="https://naveengumaste.me/blog/devops-pipeline"><img src="./assets/note-devops.svg" width="100%" alt="From git push to EC2: a CI/CD pipeline on AWS" /></a>
 </p>
 
+<br />
+
 ---
 
 <p align="center">
-  <a href="https://naveengumaste.me/setup"><img src="./assets/bento-gear.svg" width="37.2%" alt="Desk gear and hardware setup" /></a>&nbsp;<a href="https://open.spotify.com/user/31posslgzomhnuu3qvgbzqgfx4vq"><img src="./assets/bento-spotify.svg" width="31.2%" alt="Spotify corner profile" /></a>&nbsp;<a href="https://naveengumaste.me/contact"><img src="./assets/bento-contact.svg" width="30.2%" alt="Contact contact@naveengumaste.me" /></a>
+  <a href="https://naveengumaste.me/setup"><img src="./assets/bento-gear.svg" width="35%" alt="Desk gear and hardware setup" /></a>&nbsp;&nbsp;&nbsp;<a href="https://open.spotify.com/user/31posslgzomhnuu3qvgbzqgfx4vq"><img src="./assets/bento-spotify.svg" width="30.8%" alt="Spotify corner profile" /></a>&nbsp;&nbsp;&nbsp;<a href="https://naveengumaste.me/contact"><img src="./assets/bento-contact.svg" width="29.8%" alt="Contact contact@naveengumaste.me" /></a>
 </p>
